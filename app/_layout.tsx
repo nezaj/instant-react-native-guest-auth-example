@@ -27,7 +27,7 @@ export default function RootLayout() {
       <Stack>
         <Stack.Screen
           name="index"
-          options={{ headerShown: true, headerTitle: "rn-guest-test" }}
+          options={{ headerShown: true, headerTitle: "Guest Auth Persistence Test" }}
         />
         <Stack.Screen name="+not-found" />
       </Stack>
